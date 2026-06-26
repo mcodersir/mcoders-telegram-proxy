@@ -1,0 +1,24 @@
+{
+  "name": "mcoders-telegram-proxy",
+  "version": "1.0.0",
+  "description": "MCoders Telegram Proxy — Custom VLESS-over-WebSocket proxy on Cloudflare Workers with bespoke admin panel",
+  "main": "worker.js",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "vless",
+    "telegram",
+    "proxy",
+    "v2ray",
+    "iran",
+    "free-internet",
+    "mcoders"
+  ],
+  "author": "MCoders",
+  "license": "MIT"
+}
